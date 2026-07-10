@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto 2 | Conversor Térmico</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a class="brand" href="index.html">Laboratorio DWI</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="proyecto1.html">Edad</a>
+        <a class="active" href="proyecto2.html">Temperatura</a>
+        <a href="proyecto3.html">Tareas</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="tool-page">
+    <section class="tool-intro">
+      <p class="eyebrow">Proyecto de clase No. 2</p>
+      <h1>Conversor de unidades térmicas</h1>
+      <p>
+        Convierte temperaturas entre Celsius, Fahrenheit y Kelvin con control
+        estricto del estado del formulario.
+      </p>
+    </section>
+
+    <section class="tool-card">
+      <form id="temperatureForm" class="converter-grid" novalidate>
+        <div class="field-group">
+          <label for="temperatureValue">Valor numérico</label>
+          <input id="temperatureValue" name="temperatureValue" type="number" step="any" placeholder="Ej. 34" required>
+        </div>
+
+        <div class="field-group">
+          <label for="fromUnit">Unidad de origen</label>
+          <select id="fromUnit" name="fromUnit" required>
+            <option value="">Seleccionar</option>
+            <option value="celsius">Celsius</option>
+            <option value="fahrenheit">Fahrenheit</option>
+            <option value="kelvin">Kelvin</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="toUnit">Unidad de destino</label>
+          <select id="toUnit" name="toUnit" required>
+            <option value="">Seleccionar</option>
+            <option value="celsius">Celsius</option>
+            <option value="fahrenheit">Fahrenheit</option>
+            <option value="kelvin">Kelvin</option>
+          </select>
+        </div>
+
+        <button id="convertButton" class="primary-button" type="submit" disabled>Convertir</button>
+      </form>
+      <p id="temperatureMessage" class="message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+
+
+  <script src="js/app.js"></script>
+</body>
+</html>

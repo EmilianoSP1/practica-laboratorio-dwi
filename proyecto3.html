@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto 3 | Gestor de Tareas</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a class="brand" href="index.html">Laboratorio DWI</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="proyecto1.html">Edad</a>
+        <a href="proyecto2.html">Temperatura</a>
+        <a class="active" href="proyecto3.html">Tareas</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="tool-page">
+    <section class="tool-intro">
+      <p class="eyebrow">Proyecto de clase No. 3</p>
+      <h1>Gestor de actividades diarias</h1>
+      <p>
+        Administra tareas con alta, baja, edición y cambio de estado mediante
+        manipulación dinámica del DOM.
+      </p>
+    </section>
+
+    <section class="tool-card">
+      <form id="taskForm" class="task-form" novalidate>
+        <label class="sr-only" for="taskInput">Nueva tarea</label>
+        <input id="taskInput" name="taskInput" type="text" maxlength="80" placeholder="Escribe una actividad y presiona Enter" required>
+        <button class="primary-button" type="submit">Agregar</button>
+      </form>
+
+      <div class="task-summary" aria-live="polite">
+        <span id="pendingCount">0 pendientes</span>
+        <span id="completedCount">0 completadas</span>
+      </div>
+
+      <ul id="taskList" class="task-list" aria-label="Lista de tareas"></ul>
+      <p id="taskMessage" class="message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+
+
+  <script src="js/app.js"></script>
+</body>
+</html>

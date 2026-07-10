@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto 1 | Calculadora de Edad</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a class="brand" href="index.html">Laboratorio DWI</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a class="active" href="proyecto1.html">Edad</a>
+        <a href="proyecto2.html">Temperatura</a>
+        <a href="proyecto3.html">Tareas</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="tool-page">
+    <section class="tool-intro">
+      <p class="eyebrow">Proyecto de clase No. 1</p>
+      <h1>Calculadora de edad</h1>
+      <p>
+        Selecciona tu fecha de nacimiento con controles personalizados y obtén
+        el tiempo transcurrido en años y meses.
+      </p>
+    </section>
+
+    <section class="tool-card">
+      <form id="ageForm" class="form-layout" novalidate>
+        <div class="field-group">
+          <label for="birthDay">Fecha de nacimiento</label>
+          <div class="date-picker" aria-label="Selector de fecha personalizado">
+            <select id="birthDay" name="birthDay" required>
+              <option value="">Día</option>
+            </select>
+            <select id="birthMonth" name="birthMonth" required>
+              <option value="">Mes</option>
+            </select>
+            <select id="birthYear" name="birthYear" required>
+              <option value="">Año</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="primary-button" type="submit">Calcular edad</button>
+        <p id="ageMessage" class="message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+
+  <script src="js/app.js"></script>
+</body>
+</html>
